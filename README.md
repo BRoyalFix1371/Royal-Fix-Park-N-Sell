@@ -1,36 +1,36 @@
 # Royal Fix Park-N-Sell
 
-This is the editable website for Royal Fix Park-N-Sell in Hannibal, Missouri. It uses HTML, CSS and JavaScript. It requires no build step, account keys or package installation.
+**Hannibal, Missouri · December 18, 2026**  
+This folder is the complete static website. Open [index.html](index.html) to preview it. The site runs without a build step or third-party libraries. Keep the files and folders together.
 
-## Upload to GitHub
+## Update an existing GitHub site
 
-1. Extract the ZIP on your computer.
-2. Create an empty repository at [GitHub](https://github.com/new). Choose Private to keep the source restricted. Leave the option to add a README off because this folder already includes one.
-3. Open the repository’s upload link. For a repository with files, select **Add file** and then **Upload files**.
-4. Drag the files and folders inside the extracted folder into GitHub together. Keep both the `fonts` and `icons` folders intact.
-5. Commit the changes. Check that `index.html` appears on the first screen of the repository alongside `style.css`, `app.js` and `config.js`.
+1. Extract the website ZIP. Open the folder that contains `index.html`, `style.css`, `app.js`, `config.js`, `fonts` and `icons`.
+2. Open the repository's existing publishing folder on the branch used for the website. If you keep custom files or a domain configuration, preserve them. Keep customer information, completed forms and operator materials private.
+3. Select **Add file** and then **Upload files**. Drag all the extracted website contents into that folder. Keep `index.html` at the top of the publishing folder and preserve the `fonts` and `icons` subfolders.
+4. Check the changed files and commit them. Review older copies of forms in the repository. The three downloads below are the current seller documents.
+5. If using GitHub Pages, check **Settings → Pages** for the branch and folder being served. For a new static site, use **Deploy from a branch** and select the branch and folder containing `index.html`. Check visibility before you publish.
+6. Open the published address in a fresh browser window. Check **Rates**, **Seller Forms**, the phone link and **Check Availability**. Try one service and check the inquiry preview. Test all three PDFs.
 
-See [GitHub’s file upload instructions](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository).
+[GitHub file uploads](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) · [GitHub Pages settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
-## Preview the site
+## Seller documents
 
-Open `index.html` for a quick look. To test all browser features, run the following from the extracted folder with Python installed.
+- [Weekly rates](Royal-Fix-Park-N-Sell-Weekly-Rates.pdf)
+- [Weekly rental and autopay agreement](Royal-Fix-Park-N-Sell-Weekly-Autopay-Agreement.pdf) · Four-page fillable draft for Missouri legal review
+- [Lot rules](Royal-Fix-Park-N-Sell-Lot-Rules.pdf)
 
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
+Lot rent is $50 per week. If an item is unsold after week one, week two of lot rent is free. Optional detailing, marketing and mechanic services cost $100 each, billed once and separately from rent. The rate sheet and agreement contain the card fee and midweek terms.
 
-Open [the local preview](http://127.0.0.1:8000/) and press Ctrl+C in the terminal when done.
+## What the site does
 
-## Edit the site
+A visitor can call, get directions, prepare an inquiry with a vehicle, preferred start date and optional services, download the forms or create a printable sign. The visitor chooses when to send an inquiry. The website does not reserve spaces, collect card numbers, enroll anyone in autopay or charge cards. Arrange weekly autopay through the business's secure payment provider.
 
-- `index.html` contains the page text, navigation, questions and links to the two PDF downloads.
-- `config.js` contains the contact name, phone and map address. If the address changes, also update the location text and metadata in `index.html`. Update the contact details on the PDFs and social preview image separately.
-- `style.css` controls the appearance and mobile layout.
-- `app.js` handles the inquiry text, category guidance, mobile menu and printable sign. The inquiry tool lets visitors call or copy a message. It does not process reservations or payments.
-- `wordmark.svg` and `icon.svg` contain the logo. Keep the images, vehicle icons and font license files with the site.
-- The agreement is a blank fillable draft. Keep completed customer forms out of the repository.
+## Maintain the site
 
-## Hosting
+- `index.html` contains the page text, rates, service choices, FAQs, downloads and link preview metadata.
+- `config.js` contains the contact name, phone and map address. Update location text in `index.html`, the three PDFs and the preview artwork whenever those details change.
+- `app.js` controls the mobile menu, vehicle guidance, inquiry message and sign generator. If pricing changes, update the inquiry, page, PDFs and promotional material together.
+- `style.css` controls the desktop and mobile layouts. The logo, local fonts, licenses, icons and images are included.
 
-The site files are at the repository root. Use that directory as the publishing folder on a static host. Uploading these files to GitHub does not update the existing hosted site or change its privacy settings. This export contains the website files only and has no hosting credentials or Git history.
+This GitHub export is separate from the private hosted copy. Updating one does not change the other.
